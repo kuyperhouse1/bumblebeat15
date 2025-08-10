@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+env/
+venv/
+build/
+dist/
+
+# OS
+.DS_Store
+
+# Streamlit
+.streamlit/secrets.toml
+data/
+reports/
+
+# Audio
+*.wav
